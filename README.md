@@ -11,8 +11,8 @@ set up in `wrangler.jsonc`.
 
 ## Publishing
 
-First published 2026-12-26 by direct upload. A push to `main` does not publish until the repo is
-connected in Cloudflare: Workers & Pages > wagenbuch-site > Settings > Builds > Connect.
+Every push to `main` publishes to wagenbuch.com, through Cloudflare Workers Builds. No build command;
+the deploy command is `npx wrangler deploy`.
 
 ## Changing a video
 
