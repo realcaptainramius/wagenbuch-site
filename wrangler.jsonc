@@ -1,0 +1,11 @@
+{
+  // Static files only, no Worker code, so every visit is free on Cloudflare's free plan.
+  "name": "wagenbuch-site",
+  "compatibility_date": "2026-12-17",
+  "assets": { "directory": "./public", "not_found_handling": "404-page" },
+  "workers_dev": false,
+  "routes": [
+    { "pattern": "wagenbuch.com", "custom_domain": true },
+    { "pattern": "www.wagenbuch.com", "custom_domain": true }
+  ]
+}
