@@ -19,6 +19,12 @@ the deploy command is `npx wrangler deploy`.
 Each video in `public/index.html` is a link with its YouTube ID in the address and in `data-video`.
 Change both. The pictures are `public/img/video-*.webp`.
 
+## The iPhone pictures
+
+`public/img/iphone-*.webp` are simulator screenshots (1206x2622, scaled to 720 wide; the frame is CSS). To retake them,
+run `marketing/demo-stack.sh up` in the app repo, load `marketing/seed_filter.py`, and point the unmodified app at
+`http://localhost:8095` under Advanced. Set the clock with `xcrun simctl status_bar booted override --time 9:41`.
+
 ## Local preview
 
     python3 -m http.server 8092 --directory public

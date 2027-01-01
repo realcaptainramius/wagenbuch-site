@@ -57,6 +57,12 @@ h1 { font-size: clamp(2.7rem, 5.4vw, 4.6rem); line-height: 1.06; }
 .wide .copy p { margin: 0; }
 .history { width: min(430px, 100%); margin: 0 auto; border-radius: 14px; }
 
+.phones { display: grid; grid-template-columns: repeat(3, minmax(0, 300px)); justify-content: space-between; gap: 28px; }
+.phones figure { margin: 0; }
+.phones img { border: 9px solid #0a0f15; border-radius: 15.5% / 7.4%; box-shadow: 0 0 0 1px #4a5a6b, 0 18px 44px rgba(20, 32, 46, .3); }
+.phones figcaption { margin-top: 26px; }
+.phones p { margin-top: 6px; }
+
 .films { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px 32px; margin-top: 44px; }
 .films a[data-video] { position: relative; display: block; border-radius: 12px; overflow: hidden; border: 1px solid #3a4b5d; }
 .films a[data-video]:hover { border-color: var(--orange); }
@@ -98,6 +104,9 @@ footer a { color: #dbe2e9; padding: 6px 0; }
   .stage { height: 84vw; }
   .stage .app { width: 185%; top: 38%; }
   .films { grid-template-columns: minmax(0, 1fr); }
+  .phones { display: flex; gap: 24px; overflow-x: auto; scroll-snap-type: x mandatory; margin: 0 calc(-1 * var(--gutter)); padding: 4px var(--gutter) 40px; scroll-padding-left: var(--gutter); }
+  .phones figure { flex: 0 0 68%; scroll-snap-align: start; }
+  .phones + .after { margin-top: 0; }
   .crop { aspect-ratio: 1.15; object-fit: cover; object-position: 38% 0; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
